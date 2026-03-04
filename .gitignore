@@ -23,3 +23,18 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+
+# Data cache (regenerated at runtime)
+data/cache/*.parquet
+data/chart_images/*.png
+
+# Trained models (retrained at runtime)
+models/saved/*.pt
